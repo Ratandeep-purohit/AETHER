@@ -1,0 +1,166 @@
+{
+  "version": "v1.0",
+  "trained_at": "20260201_101248",
+  "feature_names": [
+    "sleep_hours_weekday",
+    "sleep_hours_weekend",
+    "sleep_consistency_score",
+    "sleep_debt_weekday",
+    "sleep_debt_weekend",
+    "sleep_variability",
+    "sleep_quality_index",
+    "exercise_frequency",
+    "caffeine_intake",
+    "screen_time_hours",
+    "caffeine_dependency",
+    "sedentary_risk",
+    "screen_overload",
+    "daily_work_hours",
+    "task_switching_frequency",
+    "deadline_pressure_score",
+    "overtime_frequency",
+    "break_frequency",
+    "cognitive_load_index",
+    "overwork_indicator",
+    "chronic_overtime",
+    "recovery_capacity",
+    "strain_index",
+    "github_commits_per_week",
+    "github_streak_gaps",
+    "study_streak_days",
+    "late_night_activity",
+    "weekend_productivity_score",
+    "commit_intensity",
+    "consistency_score",
+    "boundary_violation_score",
+    "burnout_velocity",
+    "mood_score",
+    "motivation_level",
+    "anxiety_indicator",
+    "job_satisfaction_score",
+    "sense_of_purpose_score",
+    "psychological_distress",
+    "emotional_exhaustion",
+    "mental_resilience",
+    "sleep_work_imbalance",
+    "psychosomatic_risk",
+    "digital_mental_strain",
+    "composite_risk_score"
+  ],
+  "metrics": {
+    "accuracy": 0.709,
+    "precision_weighted": 0.7135349024771624,
+    "recall_weighted": 0.709,
+    "f1_weighted": 0.7016704523172254,
+    "cv_mean": 0.6998078492392799,
+    "cv_std": 0.011902363568837575,
+    "confusion_matrix": [
+      [
+        291,
+        143,
+        0,
+        0
+      ],
+      [
+        127,
+        417,
+        0,
+        0
+      ],
+      [
+        1,
+        19,
+        1,
+        0
+      ],
+      [
+        0,
+        1,
+        0,
+        0
+      ]
+    ],
+    "classification_report": {
+      "Low": {
+        "precision": 0.6945107398568019,
+        "recall": 0.6705069124423964,
+        "f1-score": 0.6822977725674091,
+        "support": 434.0
+      },
+      "Medium": {
+        "precision": 0.7189655172413794,
+        "recall": 0.7665441176470589,
+        "f1-score": 0.7419928825622776,
+        "support": 544.0
+      },
+      "High": {
+        "precision": 1.0,
+        "recall": 0.047619047619047616,
+        "f1-score": 0.09090909090909091,
+        "support": 21.0
+      },
+      "Critical": {
+        "precision": 0.0,
+        "recall": 0.0,
+        "f1-score": 0.0,
+        "support": 1.0
+      },
+      "accuracy": 0.709,
+      "macro avg": {
+        "precision": 0.6033690642745453,
+        "recall": 0.3711675194271257,
+        "f1-score": 0.37879993650969435,
+        "support": 1000.0
+      },
+      "weighted avg": {
+        "precision": 0.7135349024771624,
+        "recall": 0.709,
+        "f1-score": 0.7016704523172254,
+        "support": 1000.0
+      }
+    }
+  },
+  "model_params": {
+    "objective": "multi:softprob",
+    "base_score": null,
+    "booster": null,
+    "callbacks": null,
+    "colsample_bylevel": null,
+    "colsample_bynode": null,
+    "colsample_bytree": 0.8,
+    "device": null,
+    "early_stopping_rounds": null,
+    "enable_categorical": false,
+    "eval_metric": "mlogloss",
+    "feature_types": null,
+    "feature_weights": null,
+    "gamma": null,
+    "grow_policy": null,
+    "importance_type": null,
+    "interaction_constraints": null,
+    "learning_rate": 0.1,
+    "max_bin": null,
+    "max_cat_threshold": null,
+    "max_cat_to_onehot": null,
+    "max_delta_step": null,
+    "max_depth": 6,
+    "max_leaves": null,
+    "min_child_weight": null,
+    "missing": NaN,
+    "monotone_constraints": null,
+    "multi_strategy": null,
+    "n_estimators": 200,
+    "n_jobs": null,
+    "num_parallel_tree": null,
+    "random_state": 42,
+    "reg_alpha": null,
+    "reg_lambda": null,
+    "sampling_method": null,
+    "scale_pos_weight": null,
+    "subsample": 0.8,
+    "tree_method": null,
+    "validate_parameters": null,
+    "verbosity": null,
+    "num_class": 4
+  }
+}

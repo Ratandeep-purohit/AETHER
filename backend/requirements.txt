@@ -1,0 +1,39 @@
+# Core Framework
+fastapi>=0.110.0
+uvicorn[standard]>=0.29.0
+pydantic>=2.7.0
+pydantic-settings>=2.2.0
+
+# Database & ORM
+sqlalchemy>=2.0.29
+alembic>=1.13.1
+
+# Authentication & Security
+python-jose[cryptography]>=3.3.0
+passlib[bcrypt]>=1.7.4
+python-multipart>=0.0.9
+
+# ML & Data Science
+# Unpinning to allow pip to find Python 3.13 compatible wheels
+scikit-learn
+xgboost
+shap
+pandas
+numpy>=2.0.0
+scipy
+joblib
+
+# Visualization & Reporting
+matplotlib
+seaborn
+
+# Utilities
+python-dotenv
+httpx
+
+# Monitoring & Logging
+loguru
+
+# Development
+pytest
+pytest-asyncio
